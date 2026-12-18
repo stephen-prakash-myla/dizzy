@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef5f0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+
+header h1 {
+    color: #237a45;
+    font-size: 36px;
+}
+
+header p {
+    color: #666;
+    margin-top: 5px;
+}
+
+.status {
+    display: inline-block;
+    color: #16833d;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+main {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.assistant-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+main h2 {
+    color: #263b2d;
+}
+
+.description {
+    color: #777;
+    margin-top: 10px;
+}
+
+.chat-box {
+    height: 220px;
+    overflow-y: auto;
+    background: #f5f8f5;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-top: 25px;
+    padding: 15px;
+    text-align: left;
+}
+
+.welcome-message {
+    color: #888;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.input-area {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #237a45;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #185c32;
+}
+
+footer {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+}
